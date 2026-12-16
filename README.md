@@ -30,19 +30,6 @@ The server runs on a free plan, so the first load can take up to 60 seconds.
 ## Tech Stack
 Next.js (TypeScript) · Tailwind CSS · Monaco Editor · Socket.io · WebRTC · Supabase
 
-## Screenshots
-
-Click any screenshot to open it in full size.
-
-### Login
-[![Login](screenshots/login.png)](screenshots/login.png)
-
-### Mentor Dashboard
-[![Dashboard](screenshots/dashboard.png)](screenshots/dashboard.png)
-
-### Live Session (Editor + Chat + Video)
-[![Session](screenshots/session.png)](screenshots/session.png)
-
 ### Screenshot links
 - [Login](screenshots/login.png)
 - [Dashboard](screenshots/dashboard.png)

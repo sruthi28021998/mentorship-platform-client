@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 1-on-1 Mentorship Platform - Client
 
-## Getting Started
+Real-time mentor–student live coding sessions.
 
-First, run the development server:
+- Live URL: https://mentorship-platform-client-pink.vercel.app
+- Server repo: https://github.com/sruthi28021998/mentorship-platform-server.git
+- Demo video: <your-link>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Demo Accounts
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Role | Email | Password |
+|---|---|---|
+| Mentor | kiran.mentor@test.com | Mentor@2145 |
+| Student | ravi.student@test.com | Student@3187 |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+How to try it:
+1. Log in as the mentor, create a session and click **Copy invite link**.
+2. Open the live URL in an **incognito window** and log in as the student.
+3. Paste the invite link in the **Join** box.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The server runs on a free plan, so the first load can take up to 60 seconds.
 
-## Learn More
+## Features
+- Login / signup with Mentor and Student roles
+- Create session (mentor) and join via link (student)
+- Shared Monaco editor with language selection (Socket.io)
+- Session chat with timestamps
+- 1-on-1 WebRTC video with mic/camera toggle
 
-To learn more about Next.js, take a look at the following resources:
+## Tech Stack
+Next.js (TypeScript) · Tailwind CSS · Monaco Editor · Socket.io · WebRTC · Supabase
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Screenshots
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Click any screenshot to open it in full size.
 
-## Deploy on Vercel
+### Login
+[![Login](screenshots/login.png)](screenshots/login.png)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Mentor Dashboard
+[![Dashboard](screenshots/dashboard.png)](screenshots/dashboard.png)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Live Session (Editor + Chat + Video)
+[![Session](screenshots/session.png)](screenshots/session.png)
+
+### Screenshot links
+- [Login](screenshots/login.png)
+- [Dashboard](screenshots/dashboard.png)
+- [Session](screenshots/session.png)
+
+## Setup
+1. Create `.env.local` with NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY and NEXT_PUBLIC_API_URL
+2. `npm install`
+3. `npm run dev`
+4. Open http://localhost:3000
+
+## Scope
+No recording, group calls or screen sharing. Uses free public STUN servers.

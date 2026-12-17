@@ -4,7 +4,7 @@ Real-time mentor–student live coding sessions.
 
 - Live URL: https://mentorship-platform-client-pink.vercel.app
 - Server repo: https://github.com/sruthi28021998/mentorship-platform-server.git
-- Demo video: <your-link>
+- Demo video: https://drive.google.com/file/d/1NfhqfyxO6i5ZTKnAdnXhOtuLfpsI6lQV/view?usp=sharing
 
 ## Demo Accounts
 
